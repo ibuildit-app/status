@@ -1,46 +1,46 @@
 {
- "geprueft": "2026-12-25T23:22:01.654Z",
+ "geprueft": "2026-12-26T03:09:19.759Z",
  "dienste": [
   {
    "id": "app",
    "name": "App und Anleitungen",
    "ok": true,
-   "ms": 646,
+   "ms": 725,
    "info": null
   },
   {
    "id": "kurzlinks",
    "name": "QR-Kurzlinks",
    "ok": true,
-   "ms": 571,
+   "ms": 743,
    "info": null
   },
   {
    "id": "portal",
    "name": "Hersteller-Portal",
    "ok": true,
-   "ms": 573,
+   "ms": 789,
    "info": null
   },
   {
    "id": "anmeldung",
    "name": "Anmeldung",
    "ok": true,
-   "ms": 204,
+   "ms": 201,
    "info": null
   },
   {
    "id": "datenbank",
    "name": "Meldungen und Tickets",
    "ok": true,
-   "ms": 38,
+   "ms": 67,
    "info": null
   },
   {
    "id": "mail",
    "name": "E-Mail-Versand",
    "ok": true,
-   "ms": 23,
+   "ms": 80,
    "info": null
   }
  ]
